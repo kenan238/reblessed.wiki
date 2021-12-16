@@ -1,1 +1,1 @@
-this thing contains everything you need to know
+hey, you, why r u looking here? read the page ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
