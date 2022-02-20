@@ -866,6 +866,7 @@ A form which can contain form elements.
 - __submit__ - Form is submitted. Receives a data object.
 - __cancel__ - Form is discarded.
 - __reset__ - Form is cleared.
+- __oninput__ - Form is cleared.
 
 ##### Methods:
 
