@@ -876,6 +876,7 @@ A form which can contain form elements.
 - __submit()__ - Submit the form.
 - __cancel()__ - Discard the form.
 - __reset()__ - Clear the form.
+- __focusChild(elem)__ - Focuses the specified child.
 
 
 #### Input (from Box)
