@@ -13,6 +13,7 @@
   - [ScrollableBox](#scrollablebox-from-box) (deprecated)
   - [ScrollableText](#scrollabletext-from-scrollablebox) (deprecated)
   - [BigText](#bigtext-from-box)
+  - [StreamBox](#streambox-from-box)
 - [Lists](#lists)
   - [List](#list-from-box)
   - [FileManager](#filemanager-from-list)
@@ -1457,6 +1458,27 @@ libcaca support.
 
 - Inherits all from Box.
 
+#### StreamBox (from Box)
+
+A box element which renders the contents of a `Stream.Readable()`
+
+##### Options:
+
+- Inherits all from Box.
+- __stream__ - The stream in question
+
+##### Properties:
+
+- Inherits all from Box.
+- __stream__ - The stream in question
+
+##### Events:
+
+- Inherits all from Box.
+
+##### Methods:
+
+- Inherits all from Element.
 
 #### Layout (from Element)
 
